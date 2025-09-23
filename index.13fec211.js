@@ -1,0 +1,2 @@
+var e=document.querySelector("thead tr"),r=Array.from(e.querySelectorAll("th")),t=r[1].cloneNode(!0);e.insertBefore(t,r[r.length-1]),document.querySelector("tbody").querySelectorAll("tr").forEach(function(e){var r=e.querySelectorAll("td"),t=r[1].cloneNode(!0);e.insertBefore(t,r[r.length-1])});var o=document.querySelector("tfoot tr"),l=o.querySelectorAll("th"),c=l[1].cloneNode(!0);o.insertBefore(c,l[l.length-1]);
+//# sourceMappingURL=index.13fec211.js.map
